@@ -6,7 +6,7 @@ I founded [FRONTIER by Barbier](https://github.com/frontier-by-barbier) to study
 
 Take the row `−1  1  1  0  1  0  0` in the diagram above. Shift it one place to the right, multiply corresponding entries and add them up. The two nonzero products cancel. **Every nontrivial cyclic shift gives zero**, while the original row paired with itself gives four. This is a circulant weighing matrix called CW(7,4).
 
-For larger matrices, I work on proving when such a row cannot exist. The [CW(182,144) preprint](https://github.com/luixbarbier-ship-it/cw-182-144/blob/main/proof.md) and its [Python checker](https://github.com/luixbarbier-ship-it/cw-182-144/blob/main/verify.py) are a starting point for independent review.
+For larger matrices, I work on proving when such a row cannot exist. The [CW(182,144) preprint](https://github.com/frontier-by-barbier/cw-182-144/blob/main/proof.md) and its [Python checker](https://github.com/frontier-by-barbier/cw-182-144/blob/main/verify.py) are a starting point for independent review.
 
 ## Selected research
 
@@ -14,8 +14,8 @@ For larger matrices, I work on proving when such a row cannot exist. The [CW(182
 | --- | --- | --- |
 | Vehicle routing | The MAMUT maintainers recorded 505 improvements to Poryos2026 benchmarks and a later round of 205 duration improvements on overlapping targets. | [Maintainers’ changelog and route credits](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md) |
 | Hypergraph partitioning | I submitted 211 candidate cuts across 57 benchmark hypergraphs for review. | [ABKGroup pull request #4](https://github.com/ABKGroup/HypergraphPartitioning/pull/4) |
-| Circulant weighing matrices | I publish preprints, classification data and verification programs for proposed nonexistence results. | [Research archive](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices) |
+| Circulant weighing matrices | I publish preprints, classification data and verification programs for proposed nonexistence results. | [Research archive](https://github.com/frontier-by-barbier/frontier-circulant-matrices) |
 
 I use Python, C++ and OpenAI Codex to develop algorithms and check computations.
 
-**Interested in reproducing a result?** I welcome independent checks and research collaborations. [Open a research issue](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices/issues) with the matrix parameters, code revision and what you observed.
+**Interested in reproducing a result?** I welcome independent checks and research collaborations. [Open a research issue](https://github.com/frontier-by-barbier/frontier-circulant-matrices/issues) with the matrix parameters, code revision and what you observed.
