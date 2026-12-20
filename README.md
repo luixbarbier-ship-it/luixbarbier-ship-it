@@ -4,9 +4,11 @@ I founded [FRONTIER by Barbier](https://github.com/frontier-by-barbier) to study
 
 I’m based in Berlin and open to **algorithm development and research engineering** roles in routing, optimization and verification. I work in Python and C++ and use OpenAI Codex to help develop algorithms and check computations.
 
-[Contact me on AI Lounge](https://ai.lounge.ai/@luisbarbier) · [Run a routing test](https://github.com/frontier-by-barbier/.github/tree/main/pilot-tests) · [See the independent benchmark record](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md)
+[Try Route Check](https://huggingface.co/spaces/Luix23/route-check) · [LinkedIn](https://www.linkedin.com/in/luis-barbier-049954418/) · [AI Lounge](https://ai.lounge.ai/@luisbarbier) · [Independent benchmark record](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md)
 
 ## When does a delivery count as late?
+
+[**Route Check**](https://huggingface.co/spaces/Luix23/route-check) lets you change a deadline, skip a stop or overload a van. Try switching clocks at a deadline of 16 minutes. The same synthetic route passes at 15.90 and fails at 16.09. Download the two verdicts as a CSV directly from your browser.
 
 In a modified Solomon R111 route, stop 70 has a deadline of 198. Truncate each travel time to one decimal place and the vehicle arrives at 197.7. Keep the Euclidean distances and it arrives at about 198.027. The visit order is identical. The choice of clock changes the verdict. [Inspect the test and its limits](https://github.com/frontier-by-barbier/.github/tree/main/pilot-tests#travel-time-at-a-delivery-deadline).
 
