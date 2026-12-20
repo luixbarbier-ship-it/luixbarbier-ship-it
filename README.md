@@ -2,7 +2,15 @@
 
 I founded [FRONTIER by Barbier](https://github.com/frontier-by-barbier) to study two questions. Can we find a better route? And when a mathematical search comes up empty, can we prove that we covered every possibility?
 
-## A small example
+I’m based in Berlin and open to **algorithm development and research engineering** roles in routing, optimization and verification. I work in Python and C++ and use OpenAI Codex to help develop algorithms and check computations.
+
+[Contact me on AI Lounge](https://ai.lounge.ai/@luisbarbier) · [Run a routing test](https://github.com/frontier-by-barbier/.github/tree/main/pilot-tests) · [See the independent benchmark record](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md)
+
+## When does a delivery count as late?
+
+In a modified Solomon R111 route, stop 70 has a deadline of 198. Truncate each travel time to one decimal place and the vehicle arrives at 197.7. Keep the Euclidean distances and it arrives at about 198.027. The visit order is identical. The choice of clock changes the verdict. [Inspect the test and its limits](https://github.com/frontier-by-barbier/.github/tree/main/pilot-tests#travel-time-at-a-delivery-deadline).
+
+## A small example in computational mathematics
 
 Take the row `−1  1  1  0  1  0  0` in the diagram above. Shift it one place to the right, multiply corresponding entries and add them up. The two nonzero products cancel. **Every nontrivial cyclic shift gives zero**, while the original row paired with itself gives four. This is a circulant weighing matrix called CW(7,4).
 
@@ -15,7 +23,5 @@ For larger matrices, I work on proving when such a row cannot exist. The [CW(182
 | Vehicle routing | The MAMUT maintainers recorded 505 improvements to Poryos2026 benchmarks and a later round of 205 duration improvements on overlapping targets. | [Maintainers’ changelog and route credits](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md) |
 | Hypergraph partitioning | I submitted 211 candidate cuts across 57 benchmark hypergraphs for review. | [ABKGroup pull request #4](https://github.com/ABKGroup/HypergraphPartitioning/pull/4) |
 | Circulant weighing matrices | I publish preprints, classification data and verification programs for proposed nonexistence results. | [Research archive](https://github.com/frontier-by-barbier/frontier-circulant-matrices) |
-
-I use Python, C++ and OpenAI Codex to develop algorithms and check computations.
 
 **Interested in reproducing a result?** I welcome independent checks and research collaborations. [Open a research issue](https://github.com/frontier-by-barbier/frontier-circulant-matrices/issues) with the matrix parameters, code revision and what you observed.
