@@ -16,7 +16,7 @@ In a modified Solomon R111 route, stop 70 has a deadline of 198. Truncate each t
 
 Take the row `−1  1  1  0  1  0  0` in the diagram above. Shift it one place to the right, multiply corresponding entries and add them up. The two nonzero products cancel. **Every nontrivial cyclic shift gives zero**, while the original row paired with itself gives four. This is a circulant weighing matrix called CW(7,4).
 
-For larger matrices, I work on proving when such a row cannot exist. The [CW(182,144) preprint](https://github.com/frontier-by-barbier/cw-182-144/blob/main/proof.md) and its [Python checker](https://github.com/frontier-by-barbier/cw-182-144/blob/main/verify.py) are a starting point for independent review.
+For larger matrices, I work on proving when such a row cannot exist. The [CW(182,144) preprint on Zenodo](https://doi.org/10.5281/zenodo.25477630) and its [Python checker](https://github.com/frontier-by-barbier/cw-182-144/blob/main/verify.py) are a starting point for independent review.
 
 ## Selected research
 
