@@ -4,7 +4,7 @@ I founded [FRONTIER by Barbier](https://github.com/frontier-by-barbier) to study
 
 I’m based in Berlin and open to **algorithm development and research engineering** roles in routing, optimization and verification. I work in Python and C++ and use OpenAI Codex to help develop algorithms and check computations.
 
-[Try Route Check](https://huggingface.co/spaces/Luix23/route-check) · [LinkedIn](https://www.linkedin.com/in/luis-barbier-049954418/) · [AI Lounge](https://ai.lounge.ai/@luisbarbier) · [ORCID](https://orcid.org/0009-0008-0274-1108) · [Independent benchmark record](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md)
+[Explore Routing Lab](https://huggingface.co/spaces/Luix23/frontier-routing-lab) · [Try Route Check](https://huggingface.co/spaces/Luix23/route-check) · [LinkedIn](https://www.linkedin.com/in/luis-barbier-049954418/) · [AI Lounge](https://ai.lounge.ai/@luisbarbier) · [ORCID](https://orcid.org/0009-0008-0274-1108) · [Independent benchmark record](https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/main/CHANGELOG.md)
 
 ## When does a delivery count as late?
 
